@@ -1,11 +1,13 @@
 # Hg CI Proof Record
-- Commit SHA: 06e3885674a5fd0dac82851970ba9f2590e689f3
-- Workflow Run URL: https://github.com/martianbose/hg/actions/runs/51589321245
+- Commit SHA: e38ea53ed21cb5d55b60ebccffccf0074664b618
+- Workflow: hg-ci
+- Workflow Run URL: https://github.com/martianbose/hg/actions/runs/51590418495
 - Status: success
+- CUQ Pilot Gate: TEMPLATE_ONLY_PENDING_CONSENTED_P01_P30 (synthetic excluded)
 
-## Verified Outputs
+## Verified Local & CI Gate Summaries
 - validate_repo.py: Validation passed.
-- eunoia.test.mjs: All 12 Eunoia functional assertions passed.
-- pass_latency.py: LinkMetrics(pass_count=16, coverage_fraction=0.1222, p50_ms=161.25, p95_ms=217.78, p99_ms=260.97)
-- cohort tests: Ran 1 test in 0.000s - OK
-- cohort_model.py (base): {'net': 189278.03, 'write_offs': 13395.82, 'feasible': True}
+- test_helplines.py: OK
+- js-tests (eunoia, buyout, cuq_scorer): pass
+- sat-sim tests & relay_continuity.py: MESH_ISL: {'total_sats': 18, 'isl_enabled': True, 'effective_availability': 0.984, 'expected_downtime_min_per_day': 23.02, 'buffer_s': 300, 'zero_disruption_guaranteed': False}
+- cohort tests & cohort_model.py: STRESS: [{'net': 189278.03, 'write_offs': 13395.82, 'feasible': True, 'buyout_default_rate': 0.04}, {'net': 170135.68, 'write_offs': 32538.17, 'feasible': True, 'buyout_default_rate': 0.1}, {'net': 140627.0, 'write_offs': 62046.85, 'feasible': True, 'buyout_default_rate': 0.2}]
