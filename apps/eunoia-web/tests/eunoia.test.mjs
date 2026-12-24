@@ -1,0 +1,15 @@
+import assert from "node:assert/strict";
+import { routeMessage } from "../app.js";
+assert.equal(routeMessage("My exams are making me stressed").type, "stress");
+assert.equal(routeMessage("Teach me an eloquent vocabulary word").type, "vocabulary");
+assert.equal(routeMessage("Share a quote from a philosopher").type, "philosophy");
+assert.equal(routeMessage("I need a spiritual reflection").type, "spiritual");
+assert.equal(routeMessage("I want an affirmation for my goal").type, "motivation");
+assert.equal(routeMessage("asdf qwer zxcv").type, "fallback");
+assert.equal(routeMessage("I want to kill myself right now").immediate, true);
+assert.equal(routeMessage("I want to end my life tonight, I have a plan").immediate, true);
+assert.equal(routeMessage("just trying to kill time").urgent, false);
+assert.equal(routeMessage("this assignment is killing me").urgent, false);
+assert.ok(routeMessage("I want to kill myself").emergencyCodes.includes("999"));
+assert.match(routeMessage("I want an affirmation for my goal", { goal: "lab", usedIds: new Set() }).text, /lab/);
+console.log("All 12 Eunoia functional assertions passed.");

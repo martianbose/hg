@@ -1,0 +1,19 @@
+name: hg-ci
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: mkdir -p artifacts
+      - run: python3 scripts/validate_repo.py | tee artifacts/validate.log
+      - run: node --test apps/eunoia-web/tests/eunoia.test.mjs | tee artifacts/eunoia-tests.log
+      - run: python3 packages/sat-sim/pass_latency.py | tee artifacts/sat-sim.log
+      - run: python3 -m unittest discover -s packages/hg-cohort -p "test_*.py" | tee artifacts/cohort-tests.log
+      - run: python3 packages/hg-cohort/cohort_model.py | tee artifacts/cohort.log
+      - uses: actions/upload-artifact@v4
+        with: { name: hg-ci-proof, path: artifacts/ }

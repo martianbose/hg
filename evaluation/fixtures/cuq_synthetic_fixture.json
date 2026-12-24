@@ -1,0 +1,11 @@
+{
+  "data_origin": "SYNTHETIC_FIXTURE_DO_NOT_REPORT",
+  "records": [
+    {
+      "participant_code": "SYN-01",
+      "consent_confirmed": false,
+      "positive_ratings": [4, 4, 4, 4, 4, 4, 4, 4],
+      "negative_ratings": [2, 2, 2, 2, 2, 2, 2, 2]
+    }
+  ]
+}
