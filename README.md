@@ -1,5 +1,15 @@
 # hg
 
+## Overview
+
+**hg** is a practical software and simulation workspace that brings together everyday mobile connectivity, device payment math, satellite link resilience, and calm, non-clinical mental wellness tools.
+
+Instead of treating each piece as a disconnected idea, the repository tests how they work together under real limits:
+- **Eunoia (Wellness & Safety):** Routes everyday check-ins, supports quiet hours and calm mode, tracks basic usage metrics, and prioritizes urgent safety prompts with local helpline fallbacks. It is not a medical service or therapy replacement.
+- **Plans & Cohort Economics:** Models 12-month device buyout math and subscriber group cash flow, including payment-default stress tests so pricing stays grounded.
+- **Satellite Relay Simulation:** Estimates pass timing, latency, and mesh store-and-forward buffering so messages can wait safely during gaps—while explicitly avoiding unrealistic "zero-outage" claims.
+- **Checks & Proof:** Uses automated scripts, unit tests, consent gates, and GitHub Actions (`hg-ci`) to verify changes before trusting results.
+
 Monorepo vertical slice combining Eunoia (non-clinical wellness routing, quiet-hours state, and telemetry), 12-month device buyout economics, MVNO cohort stress testing, and LEO relay continuity modeling.
 
 ## Scope & Guardrails
