@@ -12,6 +12,54 @@ Instead of treating each piece as a disconnected idea, the repository tests how 
 
 Monorepo vertical slice combining Eunoia (non-clinical wellness routing, quiet-hours state, and telemetry), 12-month device buyout economics, MVNO cohort stress testing, and LEO relay continuity modeling.
 
+## System Architecture
+
+See [docs/architecture.md](docs/architecture.md) for full notes.
+
+```mermaid
+flowchart LR
+  subgraph Client["Eunoia Client & Safety"]
+    APP["apps/eunoia-web/app.js<br/>Routing & Safety Guards"]
+    CALM["apps/eunoia-web/calm_mode.mjs<br/>Quiet Hours"]
+    HELP["config/helplines.json<br/>MY / IN / CA / JP / DEFAULT"]
+  end
+
+  subgraph Econ["Commercial & Cohort Layer"]
+    BUY["packages/hg-plans/buyout.mjs<br/>12m Buyout Math"]
+    COH["packages/hg-cohort/cohort_model.py<br/>Cohort P&L, Stress & CapEx"]
+  end
+
+  subgraph Relay["LEO Relay & DTN Layer"]
+    PASS["packages/sat-sim/pass_latency.py<br/>Pass & RTT Percentiles"]
+    DTN["packages/sat-sim/relay_continuity.py<br/>ISL Mesh & Store-and-Forward"]
+    REG["docs/regulatory-gate.md<br/>Spectrum & Pre-Orbital Gates"]
+  end
+
+  subgraph Eval["Telemetry, CUQ & CI Proof"]
+    TEL["packages/eunoia-telemetry/metrics.mjs"]
+    CUQ["evaluation/cuq_scorer.mjs<br/>& cuq_pilot_gate.mjs"]
+    CI[".github/workflows/ci.yml<br/>hg-ci + hg-ci-proof"]
+    PROOF["docs/ci-proof-template.md"]
+  end
+
+  APP --> HELP
+  APP --> CALM
+  APP --> TEL
+  BUY --> COH
+  COH --> REG
+  APP -. "Urgent / Offline Queue" .-> DTN
+  PASS --> DTN
+  DTN --> REG
+  TEL --> CUQ
+  CI --> APP
+  CI --> BUY
+  CI --> COH
+  CI --> PASS
+  CI --> DTN
+  CI --> CUQ
+  CI --> PROOF
+```
+
 ## Scope & Guardrails
 - **License:** MIT — see [LICENSE](LICENSE). Licensing does not grant clinical, telecom, or orbital regulatory authority.
 - **Non-Clinical Boundary:** Eunoia is not a medical device or clinical therapy replacement; urgent prompts route to emergency/crisis numbers and DTN buffering.
