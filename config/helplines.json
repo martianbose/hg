@@ -1,11 +1,29 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "max_age_days": 180,
   "regions": {
     "MY": {
       "emergency": "999",
       "crisis_line": "15555",
       "service_name": "MERS 999 / MOH Talian HEAL",
+      "last_verified": "2026-12-24"
+    },
+    "IN": {
+      "emergency": "112",
+      "crisis_line": "14416",
+      "service_name": "ERSS 112 / Tele-MANAS",
+      "last_verified": "2026-12-24"
+    },
+    "CA": {
+      "emergency": "911",
+      "crisis_line": "988",
+      "service_name": "911 Emergency / 988 Suicide Crisis Helpline",
+      "last_verified": "2026-12-24"
+    },
+    "JP": {
+      "emergency": "110 / 119",
+      "crisis_line": "0570-783-556",
+      "service_name": "Police 110 / Fire & Ambulance 119 / Yorisoi Hotline",
       "last_verified": "2026-12-24"
     },
     "DEFAULT": {
