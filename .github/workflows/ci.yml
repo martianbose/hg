@@ -1,5 +1,9 @@
 name: hg-ci
-on: [push, pull_request]
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+  workflow_dispatch:
 jobs:
   verify:
     runs-on: ubuntu-latest
@@ -11,8 +15,10 @@ jobs:
         with: { python-version: "3.12" }
       - run: mkdir -p artifacts
       - run: python3 scripts/validate_repo.py | tee artifacts/validate.log
-      - run: node --test apps/eunoia-web/tests/eunoia.test.mjs | tee artifacts/eunoia-tests.log
-      - run: python3 packages/sat-sim/pass_latency.py | tee artifacts/sat-sim.log
+      - run: python3 -m unittest scripts/test_helplines.py | tee artifacts/helpline-tests.log
+      - run: node --test apps/eunoia-web/tests/eunoia.test.mjs packages/hg-plans/buyout.test.mjs evaluation/cuq_scorer.test.mjs | tee artifacts/js-tests.log
+      - run: python3 -m unittest discover -s packages/sat-sim -p "test_*.py" | tee artifacts/sat-tests.log
+      - run: python3 packages/sat-sim/relay_continuity.py | tee artifacts/relay.log
       - run: python3 -m unittest discover -s packages/hg-cohort -p "test_*.py" | tee artifacts/cohort-tests.log
       - run: python3 packages/hg-cohort/cohort_model.py | tee artifacts/cohort.log
       - uses: actions/upload-artifact@v4

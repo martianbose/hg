@@ -38,3 +38,18 @@ if __name__ == "__main__":
     b = CohortParams()
     print("BASE:", simulate_cohort(b))
     print("STRESS:", stress_test_defaults(b))
+
+def compare_relay_paths(base_net: float) -> dict:
+    paths = {
+        "hosted_payload_lease_12m": -85000.0,
+        "rideshare_cubesat_demo_12m": -240000.0,
+        "owned_leo_mesh_slice_12m": -1800000.0,
+    }
+    return {
+        name: {
+            "relay_cost_12m": capex,
+            "combined_net": round(base_net + capex, 2),
+            "self_funded_by_cohort": (base_net + capex) > 0,
+        }
+        for name, capex in paths.items()
+    }
