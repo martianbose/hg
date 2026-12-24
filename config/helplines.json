@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0.0",
+  "max_age_days": 180,
+  "regions": {
+    "MY": {
+      "emergency": "999",
+      "crisis_line": "15555",
+      "service_name": "MERS 999 / MOH Talian HEAL",
+      "last_verified": "2026-12-24"
+    },
+    "DEFAULT": {
+      "emergency": "local emergency number",
+      "crisis_line": "findahelpline.com",
+      "service_name": "Regional directory fallback",
+      "last_verified": "2026-12-24"
+    }
+  }
+}

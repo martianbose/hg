@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0.0",
+  "data_origin": "EMPTY_COLLECTION_TEMPLATE",
+  "participants": [
+    {
+      "code": "P01",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P02",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P03",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P04",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P05",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P06",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P07",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P08",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P09",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P10",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P11",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P12",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P13",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P14",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P15",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P16",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P17",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P18",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P19",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P20",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P21",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P22",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P23",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P24",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P25",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P26",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P27",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P28",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P29",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    },
+    {
+      "code": "P30",
+      "consent_confirmed": null,
+      "positive_ratings": [],
+      "negative_ratings": []
+    }
+  ]
+}
