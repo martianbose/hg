@@ -1,0 +1,10 @@
+import assert from "node:assert/strict";
+import { calculateBuyout } from "./buyout.mjs";
+const mid = calculateBuyout({ deviceMsrp: 1200, monthsPaid: 4, buyoutDiscountRate: 0.05 });
+assert.equal(mid.remainingMonths, 8);
+assert.equal(mid.buyoutPayoff, 760);
+assert.equal(mid.netSavingsVsPlan, 40);
+const done = calculateBuyout({ deviceMsrp: 1200, monthsPaid: 12, buyoutDiscountRate: 0.05 });
+assert.equal(done.remainingPrincipal, 0);
+assert.throws(() => calculateBuyout({ deviceMsrp: 1200, termMonths: 0 }));
+console.log("Buyout edge-case tests passed.");
