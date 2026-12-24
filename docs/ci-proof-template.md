@@ -1,7 +1,7 @@
 # Hg CI Proof Record
-- Commit SHA: e38ea53ed21cb5d55b60ebccffccf0074664b618
+- Commit SHA: b888ab7b6c4a6419ba7ac19c6641ad4b5560fdd7
 - Workflow: hg-ci
-- Workflow Run URL: https://github.com/martianbose/hg/actions/runs/51590418495
+- Workflow Run URL: https://github.com/martianbose/hg/actions/runs/51590985707
 - Status: success
 - CUQ Pilot Gate: TEMPLATE_ONLY_PENDING_CONSENTED_P01_P30 (synthetic excluded)
 
