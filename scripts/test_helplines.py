@@ -1,4 +1,5 @@
-import json, unittest
+import json
+import unittest
 from datetime import date
 from pathlib import Path
 
