@@ -14,10 +14,10 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install dependencies
-        run: python -m pip install --upgrade pip && pip install -e ".[dev]"
+        run: python -m pip install --upgrade pip && pip install pytest ruff
       - name: Ensure no JS/TS files exist
         run: |
-          if find . -not -path "./.git*" -not -path "./.github*" \( -name "*.js" -o -name "*.mjs" -o -name "*.cjs" -o -name "*.ts" \) | grep -q .; then
+          if find . -not -path './.git*' -not -path './.github*' \( -name '*.js' -o -name '*.mjs' -o -name '*.cjs' -o -name '*.ts' \) | grep -q .; then
             echo "JavaScript/TypeScript files are not allowed in this repository."
             exit 1
           fi
