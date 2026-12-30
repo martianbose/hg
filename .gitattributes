@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.py linguist-detectable=true
+*.js linguist-vendored
+*.mjs linguist-vendored
+*.cjs linguist-vendored
+*.jsx linguist-vendored
+*.ts linguist-vendored
+*.tsx linguist-vendored
+*.html linguist-vendored
+*.css linguist-vendored
