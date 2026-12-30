@@ -22,7 +22,8 @@ def simulate_leo_link(minutes=1440, pass_period_min=95, visible_min=11, base_rtt
             samples.append(base_rtt_ms * 3.5 + rng.expovariate(1 / 25.0))
     samples.sort()
     n = len(samples)
-    pct = lambda p: round(samples[min(n - 1, int(p * n))], 2)
+    def pct(p):
+        return round(samples[min(n - 1, int(p * n))], 2)
     return LinkMetrics(math.ceil(minutes / pass_period_min), round(visible / minutes, 4), pct(0.50), pct(0.95), pct(0.99))
 
 if __name__ == "__main__":
